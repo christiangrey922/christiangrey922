@@ -1,0 +1,48 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
+      <stop offset="0.5" stop-color="#101827"/>
+      <stop offset="1" stop-color="#06121A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="140" y1="70" x2="1050" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54E6FF"/>
+      <stop offset="0.5" stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#44F0B1"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+
+  <g opacity="0.18">
+    <path d="M0 72H1200M0 144H1200M0 216H1200M0 288H1200" stroke="#A8B3CF"/>
+    <path d="M120 0V360M240 0V360M360 0V360M480 0V360M600 0V360M720 0V360M840 0V360M960 0V360M1080 0V360" stroke="#A8B3CF"/>
+  </g>
+
+  <g filter="url(#glow)" opacity="0.9">
+    <circle cx="932" cy="95" r="7" fill="#54E6FF"/>
+    <circle cx="1010" cy="160" r="7" fill="#8B7CFF"/>
+    <circle cx="900" cy="232" r="7" fill="#44F0B1"/>
+    <circle cx="1080" cy="265" r="7" fill="#54E6FF"/>
+    <path d="M932 95L1010 160L900 232L1080 265M932 95L900 232M1010 160L1080 265" stroke="url(#line)" stroke-width="2"/>
+  </g>
+
+  <rect x="74" y="73" width="12" height="214" rx="6" fill="url(#line)"/>
+
+  <text x="120" y="145" fill="#F5F7FB" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">
+    christiangrey922
+  </text>
+  <text x="122" y="195" fill="#A9B7CF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">
+    AI Agents • Automation • Developer Infrastructure • Open Source
+  </text>
+  <text x="122" y="245" fill="#66E3D0" font-family="monospace" font-size="20">
+    &gt; building practical systems, one repository at a time_
+  </text>
+</svg>
